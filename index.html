@@ -1,62 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title></title>
-    <meta property="og:title" content="CRUD Kelompok 6">
-    <meta property="og:description" content="Hallo, Kami Dari Kelompok 6 Akan Membuat CRUD dengan Tema Transportasi">
-    <meta property="og:image" content="">
-    <link rel="stylesheet" href="css/halamanUtama.css">
+    <link rel="stylesheet" href="css/halamanTerakhir.css">  
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <ul>
-                <li>Team 6 PPLG X-4</li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <section class="tulisan-berjalan">
-            <article>
-                <h1>Selamat Datang Di Halaman Utama</h1>
-                <p class="p">Bersama Team Saya Yang Berisi 3 Orang</p>
-            </article>
-        </section>
+    <div class="page-header">
+        <div class="page-tag">Kelola Bus</div>
+        <h1 class="page-title">Manajemen <em>Bus</em></h1>
+    </div>
 
-        <section class="container">
-            <h2 class="team">The Team</h2>
-            <figure class="card">
-                <img src="foto fazriel.jpeg" alt="Foto Fazriel">
-                <div class="info-card">
-                    <h2>Mochamad Fazriel M.</h2>
-                    <p>Front-End | CSS</p>
+    <div class="main-content">
+
+        <aside>
+            <div class="form-card">
+                <div class="form-card-title">Tambah Data Bus</div>
+
+                <div class="form-group">
+                    <label for="namaBus">Nama Bus</label>
+                    <input type="text" id="namaBus" placeholder="cth. Sumber Kencono">
                 </div>
-            </figure>
-                
-            <figure class="card">
-                <img src="foto annas.jpeg" alt="Foto Zaidan">
-                    <div class="info-card">
-                        <h2>Muhamad Zaidan A.</h2>
-                        <p>Front-End | HTML</p>
-                    </div>
-            </figure>
+                <div class="form-group">
+                    <label for="tujuanBus">Tujuan</label>
+                    <input type="text" id="tujuanBus" placeholder="cth. Surabaya">
+                </div>
+                <div class="form-group">
+                    <label for="jamBus">Jam Berangkat</label>
+                    <input type="time" id="jamBus">
+                </div>
+                <div class="form-group">
+                    <label for="hargaBus">Harga (Rp)</label>
+                    <input type="number" id="hargaBus" placeholder="cth. 75000">
+                </div>
 
-            <figure class="card">
-                <img src="foto azka.jpeg" alt="Foto Azka">
-                    <div class="info-card">
-                        <h2>Muhamad Azka A.</h2>
-                        <p>Back-End | JavaScript</p>
-                    </div>
-            </figure>
+                <button class="btn-simpan" onclick="tambahData()">Simpan Data</button>
+            </div>
+        </aside>
+
+        <section class="table-section">
+            <div class="table-header">
+                <div class="table-title">Daftar Bus</div>
+                <div class="table-count" id="jumlahData">0 armada</div>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nama</th>
+                            <th>Tujuan</th>
+                            <th>Jam</th>
+                            <th>Harga</th>
+                            <th>Waktu</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tempatData">
+                        <tr>
+                            <td colspan="7">
+                                    <p>Belum ada data. Tambahkan bus pertama Anda.</p>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section class="anchor">
-            <h3 class="h3">Penasaran atau Hanya Ingin Mencoba? Klik Tombol Dibawah Ini</h3>
-            <a href="index2.html" class="btn-bus">Halaman Ticket Bus</a>
-        </section>
-    </main>
+    </div>
+    <script src="js/script.js"></script>
 </body>
 </html>

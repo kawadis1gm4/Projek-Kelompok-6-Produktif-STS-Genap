@@ -9,8 +9,8 @@ function tambahData() {
     const jam = document.getElementById("jamBus").value;
     const harga = document.getElementById("hargaBus").value;
 
-    // kriteria: kotak dialog (buat validasi input data bus)
-    if (nama === "" || rute === "") {
+    // kriteria: kotak dialog (buat validasi input data bus biar ngga kosong pas di simpan)
+    if (nama === "" || rute === "" || jam === "" || harga === "") {
         alert("Jangan dikosongkan ya!");
         return;
     }
